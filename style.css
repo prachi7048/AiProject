@@ -1,19 +1,117 @@
-body{
-    background-color:rgb(193, 198, 202);
+body {
+    margin: 0;
+    background-color: rgb(209, 224, 226);
+    font-family: Arial, sans-serif;
 }
-
 .login-container {
-    width: 300px;
-    margin: 100px auto;
-    background-color: rgb(247, 17, 17);
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 1200px;
+    height: 600px;
+    margin: 50px auto;
+    display: flex;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 .login-form {
+    width: 50%;
+    padding: 35px;
+    box-sizing: border-box;
+}
+.login-form img {
+    width: 55px;
+    height: 55px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+.login-form h2 {
+    margin-bottom: 25px;
+    margin-left:40px;
+    color: #f012ad;
+    font-size: 30px;
+    font-weight: bold;
+    font-family:verdana, sans-serif;
+}
+.login-form h1{
+    margin-bottom:-9px;
+    /*margin-top: 15px;*/
+    font-size: 35px;
+    font-weight: bold;
+}
+.login-form p{
+    /*margin-bottom: 20px;*/
+    font-size: 16px;
+    color: #535151;
+}
+.role{
+    margin: 25px 0;
+    display: flex;
+    gap: 15px;
+}
+.role button {
+    width: 130px;
+    padding: 10px;
+    border: 1px solid #1a1919;
+    border-radius: 18px;
+    background-color: #f1eef0;
+    color: rgb(17, 17, 17);
+    font-size: 17px;
+    cursor: pointer;
+}
+.login-form form{
     display: flex;
     flex-direction: column;
+}
+.login-form label{
+    margin-bottom: 7px;
+    margin-top: 12px;
+    font-size: 18px;
+    font-weight: 100;
+}
+.login-form input{
+    width: 350px;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border: 1px solid #ccc;
+     background-color: #f7e4ee;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.login-form button2{
+    width: 350px;
+    padding:12px;
     margin-top: 10px;
     margin-bottom: 10px;
-    background-color: rgb(24, 23, 23);
-    border-radius: 30px;
+    border: none;
+    background-color: #f012ad;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}
+.login-image{
+    width: 50%;
+    background-color: #f9ddf2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+.login-image img{
+    width: 90%;
+    height: 90%;
+    border-radius: 20px;
+}
+.login-image h2 {
+    margin-top: 25px;
+    margin-bottom:10px;
+}
+
+.login-image p {
+    color: gray;
 }

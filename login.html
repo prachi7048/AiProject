@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendAI Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- Left Side -->
+        <div class="login-form">
+
+            <h2><img src="images/attendai_logo.png" alt="AttendAI Logo">AttendAI</h2>
+
+            <h1>Welcome Back! 👋</h1>
+            <p>Ready to make attendance easy?</p>
+
+            <div class="role">
+                <button type="button" id="adminBtn">Admin</button>
+                <button type="button" id="studentBtn">Student</button>
+            </div>
+
+            <form id="loginForm" action="Loginpage" method="post">
+
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required>
+
+                <button2 type="submit">Login →</button>
+
+            </form>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="login-image">
+
+            <img src="images/login.png" alt="Login Image">
+
+            <h2>Smart Education</h2>
+            <p>Attendance made simple and automated.</p>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
