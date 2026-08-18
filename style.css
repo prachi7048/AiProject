@@ -1,0 +1,19 @@
+body{
+    background-color:rgb(193, 198, 202);
+}
+
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    background-color: rgb(247, 17, 17);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.login-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(24, 23, 23);
+    border-radius: 30px;
+}
