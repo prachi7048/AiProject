@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AttendAI - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin(1).css">
+</head>
+
+<body>
+
+    <div class="admin-dashboard">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <img src="images/attendai_logo.png" alt="AttendAI Logo">
+                <h2>AttendAI</h2>
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="#" id="dashboardMenu" class="active">
+                    Dashboard
+                </a>
+
+                <a href="#" id="studentsMenu">
+                    Students
+                </a>
+
+                <a href="#" id="attendanceMenu">
+                    Attendance
+                </a>
+
+                <a href="#" id="analyticsMenu">
+                    Analytics
+                </a>
+
+                <a href="#" id="reportsMenu">
+                    Reports
+                </a>
+
+                <a href="#" id="notificationsMenu">
+                    Notifications
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="#" id="settingsMenu">
+                    Settings
+                </a>
+
+                <a href="login.html">
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+
+            <!-- ================= TOP BAR ================= -->
+
+            <header class="top-bar">
+
+                <div class="page-title">
+                    <p>Dashboard</p>
+                    <h1>Admin Dashboard</h1>
+                </div>
+
+                <div class="admin-profile">
+
+                    <img src="images/admin.png" alt="Admin">
+
+                    <div>
+                        <h3> <a href="./login.html">Login</a></h3>
+                        <p>Administrator</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================================================= -->
+            <!-- ================= DASHBOARD ===================== -->
+            <!-- ================================================= -->
+
+            <section id="dashboardSection">
+
+
+                <!-- Welcome -->
+                <section class="welcome-section">
+
+                    <h2>Good Morning, Admin 👋</h2>
+
+                    <p>
+                        Here's what's happening across your institute today.
+                    </p>
+
+                </section>
+
+
+                <!-- Statistics Cards -->
+                <section class="stats-container">
+
+                    <div class="stat-card">
+
+                        <h3>Total Students</h3>
+
+                        <p>1,240</p>
+
+                        <span>Students registered</span>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3>Total Teachers</h3>
+
+                        <p>85</p>
+
+                        <span>Active teachers</span>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3>Total Subjects</h3>
+
+                        <p>42</p>
+
+                        <span>Active subjects</span>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3>Today's Attendance</h3>
+
+                        <p>92%</p>
+
+                        <span>Overall attendance</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Attendance and AI Section -->
+                <section class="dashboard-row">
+
+
+                    <!-- Attendance Overview -->
+                    <div class="attendance-overview">
+
+                        <div class="section-heading">
+
+                            <h2>Attendance Overview</h2>
+
+                            <select>
+                                <option>Today</option>
+                                <option>This Week</option>
+                                <option>This Month</option>
+                            </select>
+
+                        </div>
+
+                        <div class="attendance-chart">
+
+                            <div class="attendance-circle">
+                                <span>92%</span>
+                                <small>Present</small>
+                            </div>
+
+                        </div>
+
+                        <div class="attendance-summary">
+
+                            <div>
+                                <span>Present</span>
+                                <strong>1,140</strong>
+                            </div>
+
+                            <div>
+                                <span>Absent</span>
+                                <strong>100</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AI Insights -->
+                    <div class="ai-insights">
+
+                        <div class="section-heading">
+
+                            <h2>AI Attendance Insights</h2>
+
+                        </div>
+
+
+                        <div class="insight-card">
+
+                            <h3>📈 Attendance Trend</h3>
+
+                            <p>
+                                Overall attendance has improved by 8%
+                                compared to last week.
+                            </p>
+
+                        </div>
+
+
+                        <div class="insight-card">
+
+                            <h3>⚠️ Low Attendance</h3>
+
+                            <p>
+                                12 students currently have attendance
+                                below 75%.
+                            </p>
+
+                        </div>
+
+
+                        <div class="insight-card">
+
+                            <h3>🤖 AI Recommendation</h3>
+
+                            <p>
+                                Consider sending attendance reminders
+                                to students with low attendance.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Low Attendance Students -->
+                <section class="low-attendance-section">
+
+                    <div class="section-heading">
+
+                        <h2>Low Attendance Students</h2>
+
+                        <a href="#">View All</a>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Student</th>
+
+                                <th>Roll No.</th>
+
+                                <th>Class</th>
+
+                                <th>Attendance</th>
+
+                                <th>Status</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="attendanceTableBody">
+
+                            <tr>
+
+                                <td>Rahul Sharma</td>
+
+                                <td>CS101</td>
+
+                                <td>CSE-A</td>
+
+                                <td>68%</td>
+
+                                <td>Low</td>
+
+                                <td>
+                                    <button>View</button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Anjali Patel</td>
+
+                                <td>CS115</td>
+
+                                <td>CSE-B</td>
+
+                                <td>72%</td>
+
+                                <td>Low</td>
+
+                                <td>
+                                    <button>View</button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Arjun Kumar</td>
+
+                                <td>CS124</td>
+
+                                <td>CSE-A</td>
+
+                                <td>74%</td>
+
+                                <td>Low</td>
+
+                                <td>
+                                    <button>View</button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </section>
+
+
+                <!-- Recent Activity -->
+                <section class="recent-activity">
+
+                    <div class="section-heading">
+
+                        <h2>Recent Activity</h2>
+
+                        <a href="#">View All</a>
+
+                    </div>
+
+
+                    <div class="activity-list">
+
+                        <div class="activity-item">
+
+                            <span>New student registered</span>
+
+                            <small>5 minutes ago</small>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <span>Attendance completed for CSE-A</span>
+
+                            <small>20 minutes ago</small>
+
+                        </div>
+
+
+                        <div class="activity-item">
+
+                            <span>New teacher added</span>
+
+                            <small>1 hour ago</small>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ================= STUDENTS ====================== -->
+            <!-- ================================================= -->
+
+            <!-- Students Section -->
+<section id="studentsSection">
+
+    <div class="page-section-header">
+
+        <div>
+            <h1>Students</h1>
+            <p>Manage all students in your institute.</p>
+        </div>
+
+        <button class="add-student-btn" id="openAddStudent">
+            + Add Student
+        </button>
+
+    </div>
+
+
+    <!-- Search and Filter -->
+
+    <div class="student-controls">
+
+        <input
+            type="text"
+            id="studentSearch"
+            placeholder="Search by name or roll number"
+        >
+
+        <select id="classFilter">
+
+            <option value="all">All Classes</option>
+            <option value="CSE-A">CSE-A</option>
+            <option value="CSE-B">CSE-B</option>
+            <option value="CSE-C">CSE-C</option>
+
+        </select>
+
+    </div>
+
+
+    <!-- Students Table -->
+
+    <div class="students-table-section">
+
+        <div class="section-heading">
+            <h2>Student List</h2>
+            <span id="studentCount">3 Students</span>
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No.</th>
+                    <th>Email</th>
+                    <th>Class</th>
+                    <th>Section</th>
+                    <th>Attendance</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- Add/Edit Student Modal -->
+
+<div class="student-modal" id="studentModal">
+
+    <div class="student-modal-box">
+
+        <div class="modal-header">
+
+            <h2 id="modalTitle">Add Student</h2>
+
+            <button id="closeStudentModal">×</button>
+
+        </div>
+
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter student name"
+                required
+            >
+
+
+            <label>Roll Number</label>
+
+            <input
+                type="text"
+                id="studentRoll"
+                placeholder="Enter roll number"
+                required
+            >
+
+
+            <label>Email</label>
+
+            <input
+                type="email"
+                id="studentEmail"
+                placeholder="Enter email"
+                required
+            >
+
+
+            <label>Class</label>
+
+            <select id="studentClass" required>
+
+                <option value="">Select Class</option>
+                <option value="CSE-A">CSE-A</option>
+                <option value="CSE-B">CSE-B</option>
+                <option value="CSE-C">CSE-C</option>
+
+            </select>
+
+
+            <label>Section</label>
+
+            <select id="studentSection" required>
+
+                <option value="">Select Section</option>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+
+            </select>
+
+
+            <div class="modal-buttons">
+
+                <button type="button" id="cancelStudent">
+                    Cancel
+                </button>
+
+                <button type="submit" id="saveStudent">
+                    Add Student
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- Delete Confirmation Modal -->
+
+<div class="delete-modal" id="deleteModal">
+
+    <div class="delete-modal-box">
+
+        <h2>Delete Student?</h2>
+
+        <p id="deleteMessage">
+            Are you sure you want to delete this student?
+        </p>
+
+        <div class="delete-modal-buttons">
+
+            <button id="cancelDelete">
+                Cancel
+            </button>
+
+            <button id="confirmDelete">
+                Delete
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- View Student Modal -->
+<div class="view-modal" id="viewStudentModal">
+    <div class="view-modal-box">
+        <div class="modal-header">
+            <h2>Student Details</h2>
+            <button id="closeViewModal">×</button>
+        </div>
+        <div class="view-student-details" id="viewStudentDetails"></div>
+    </div>
+</div>
+
+
+            <!-- ================================================= -->
+            <!-- ================= ATTENDANCE =================== -->
+            <!-- ================================================= -->
+
+            <section id="attendanceSection">
+
+                <div class="page-section-header">
+
+                    <div>
+
+                        <h1>Attendance</h1>
+
+                        <p>
+                            Monitor and manage attendance across classes.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-filters">
+
+    <select id="attendanceClassFilter">
+
+        <option value="all">All Classes</option>
+        <option value="CSE-A">CSE-A</option>
+        <option value="CSE-B">CSE-B</option>
+        <option value="CSE-C">CSE-C</option>
+
+    </select>
+
+
+    <select id="attendanceSubjectFilter">
+
+        <option value="all">All Subjects</option>
+        <option value="DBMS">DBMS</option>
+        <option value="DAA">DAA</option>
+        <option value="Java">Java</option>
+        <option value="IoT">IoT</option>
+
+    </select>
+
+
+    <input
+        type="date"
+        id="attendanceDateFilter"
+    >
+    <input
+    type="text"
+    id="attendanceStudentSearch"
+    placeholder="Search student or roll number"
+>
+
+</div>
+
+
+                <div class="attendance-stats">
+
+                    <div class="attendance-stat-card">
+
+                        <span>Today's Attendance</span>
+
+                        <h2>92%</h2>
+
+                    </div>
+
+
+                    <div class="attendance-stat-card">
+
+                        <span>Present</span>
+
+                        <h2>1,140</h2>
+
+                    </div>
+
+
+                    <div class="attendance-stat-card">
+
+                        <span>Absent</span>
+
+                        <h2>100</h2>
+
+                    </div>
+
+
+                    <div class="attendance-stat-card">
+
+                        <span>Low Attendance</span>
+
+                        <h2>42</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-table-section">
+
+                    <div class="section-heading">
+
+                        <h2>Attendance Records</h2>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Student</th>
+
+                                <th>Roll No.</th>
+
+                                <th>Subject</th>
+
+                                <th>Class</th>
+
+                                <th>Date</th>
+
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>Rahul Sharma</td>
+
+                                <td>CS101</td>
+
+                                <td>DBMS</td>
+
+                                <td>CSE-A</td>
+
+                                <td>18 Aug 2026</td>
+
+                                <td>Present</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Anjali Patel</td>
+
+                                <td>CS115</td>
+
+                                <td>DAA</td>
+
+                                <td>CSE-B</td>
+
+                                <td>18 Aug 2026</td>
+
+                                <td>Present</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Arjun Kumar</td>
+
+                                <td>CS124</td>
+
+                                <td>Java</td>
+
+                                <td>CSE-A</td>
+
+                                <td>18 Aug 2026</td>
+
+                                <td>Absent</td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ================= ANALYTICS ==================== -->
+            <!-- ================================================= -->
+
+            <section id="analyticsSection">
+
+                <div class="page-section-header">
+
+                    <div>
+
+                        <h1>Analytics</h1>
+
+                        <p>
+                            Analyze attendance performance and trends.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-filters">
+
+                    <select>
+
+                        <option>This Month</option>
+
+                        <option>This Week</option>
+
+                        <option>This Semester</option>
+
+                    </select>
+
+                    <select>
+
+                        <option>All Classes</option>
+
+                        <option>CSE-A</option>
+
+                        <option>CSE-B</option>
+
+                        <option>CSE-C</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="analytics-cards">
+
+                    <div class="analytics-card">
+
+                        <span>Overall Attendance</span>
+
+                        <h2>92%</h2>
+
+                        <p>+8% from last month</p>
+
+                    </div>
+
+
+                    <div class="analytics-card">
+
+                        <span>Best Performing Class</span>
+
+                        <h2>CSE-B</h2>
+
+                        <p>95% attendance</p>
+
+                    </div>
+
+
+                    <div class="analytics-card">
+
+                        <span>Lowest Attendance</span>
+
+                        <h2>CSE-C</h2>
+
+                        <p>78% attendance</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-chart-section">
+
+                    <h2>Attendance Trend</h2>
+
+                    <div class="chart-placeholder">
+
+                        Attendance chart will appear here.
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-ai">
+
+                    <h2>AI Analysis</h2>
+
+                    <p>
+                        Attendance has improved compared to the previous
+                        period. Students with attendance below 75% need
+                        attention.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ================= REPORTS ====================== -->
+            <!-- ================================================= -->
+
+            <section id="reportsSection">
+
+                <div class="page-section-header">
+
+                    <div>
+
+                        <h1>Reports</h1>
+
+                        <p>
+                            Generate and manage attendance reports.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="report-options">
+
+                    <div class="report-card">
+
+                        <h2>Daily Attendance Report</h2>
+
+                        <p>
+                            View attendance for a selected date.
+                        </p>
+
+                        <button>Generate Report</button>
+
+                    </div>
+
+
+                    <div class="report-card">
+
+                        <h2>Monthly Attendance Report</h2>
+
+                        <p>
+                            View monthly attendance summary.
+                        </p>
+
+                        <button>Generate Report</button>
+
+                    </div>
+
+
+                    <div class="report-card">
+
+                        <h2>Student Attendance Report</h2>
+
+                        <p>
+                            Generate individual student attendance.
+                        </p>
+
+                        <button>Generate Report</button>
+
+                    </div>
+
+
+                    <div class="report-card">
+
+                        <h2>Class Attendance Report</h2>
+
+                        <p>
+                            Generate class-wise attendance report.
+                        </p>
+
+                        <button>Generate Report</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ================ NOTIFICATIONS ================== -->
+            <!-- ================================================= -->
+
+            <section id="notificationsSection">
+
+                <div class="page-section-header">
+
+                    <div>
+
+                        <h1>Notifications</h1>
+
+                        <p>
+                            Manage important system notifications.
+                        </p>
+
+                    </div>
+
+                    <button class="add-notification-btn">
+                        + New Notification
+                    </button>
+
+                </div>
+
+
+                <div class="notification-list">
+
+
+                    <div class="notification-card">
+
+                        <div>
+
+                            <h3>Low Attendance Alert</h3>
+
+                            <p>
+                                12 students have attendance below 75%.
+                            </p>
+
+                        </div>
+
+                        <span>Today</span>
+
+                    </div>
+
+
+                    <div class="notification-card">
+
+                        <div>
+
+                            <h3>Attendance Completed</h3>
+
+                            <p>
+                                CSE-A attendance has been completed.
+                            </p>
+
+                        </div>
+
+                        <span>Today</span>
+
+                    </div>
+
+
+                    <div class="notification-card">
+
+                        <div>
+
+                            <h3>New Student Registered</h3>
+
+                            <p>
+                                A new student has been added to CSE-B.
+                            </p>
+
+                        </div>
+
+                        <span>Yesterday</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ================= SETTINGS ===================== -->
+            <!-- ================================================= -->
+
+            <section id="settingsSection">
+
+                <div class="page-section-header">
+
+                    <div>
+
+                        <h1>Settings</h1>
+
+                        <p>
+                            Manage AttendAI system settings.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="settings-container">
+
+
+                    <div class="settings-card">
+
+                        <h2>Institute Information</h2>
+
+                        <label>Institute Name</label>
+
+                        <input
+                            type="text"
+                            value="Greater Noida Institute"
+                        >
+
+
+                        <label>Institute Email</label>
+
+                        <input
+                            type="email"
+                            value="admin@institute.com"
+                        >
+
+
+                        <button>Save Changes</button>
+
+                    </div>
+
+
+                    <div class="settings-card">
+
+                        <h2>Attendance Settings</h2>
+
+                        <label>Minimum Attendance Percentage</label>
+
+                        <input
+                            type="number"
+                            value="75"
+                        >
+
+
+                        <label>Low Attendance Alert</label>
+
+                        <select>
+
+                            <option>Enabled</option>
+
+                            <option>Disabled</option>
+
+                        </select>
+
+
+                        <button>Save Changes</button>
+
+                    </div>
+
+
+                    <div class="settings-card">
+
+                        <h2>AI Attendance Settings</h2>
+
+                        <label>Face Recognition</label>
+
+                        <select>
+
+                            <option>Enabled</option>
+
+                            <option>Disabled</option>
+
+                        </select>
+
+
+                        <label>AI Attendance Alerts</label>
+
+                        <select>
+
+                            <option>Enabled</option>
+
+                            <option>Disabled</option>
+
+                        </select>
+
+
+                        <button>Save Changes</button>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

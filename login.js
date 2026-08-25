@@ -1,5 +1,6 @@
 const adminBtn = document.getElementById("adminBtn");
 const studentBtn = document.getElementById("studentBtn");
+const teacherBtn = document.getElementById("teacherBtn");
 
 const emailInput = document.querySelector('input[name="email"]');
 const passwordInput = document.querySelector('input[name="password"]');
@@ -43,3 +44,29 @@ studentBtn.addEventListener("click", function () {
     adminBtn.style.backgroundColor = "#f1eef0";
     adminBtn.style.color = "black";
 });
+
+// Teacher button
+teacherBtn.addEventListener("click", function () {
+
+    selectedRole = "Teacher";
+
+    // Previous information clear
+    emailInput.value = "";
+    passwordInput.value = "";
+
+    // Teacher active
+    teacherBtn.style.backgroundColor = "#f012ad";
+    teacherBtn.style.color = "white";
+
+    // Admin inactive
+    adminBtn.style.backgroundColor = "#f1eef0";
+    adminBtn.style.color = "black";
+});
+
+  adminBtn = document.getElementById("adminBtn");
+
+adminBtn.addEventListener("click", function () {
+
+    window.location.href = "admin.html";
+
+});  
